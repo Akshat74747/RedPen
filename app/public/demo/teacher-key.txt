@@ -1,0 +1,16 @@
+1 B. 2 C. 3 A. 4 C. 5 B. 6 A. 7 A. 8 C. 9 A. 10 B. 11 B. 12 C. 13 B. 14 C. 15 B. 16 C. 17 B. 18 C. 19 B. 20 B.
+21. Learning from labelled data, where each input has a known output, so the model can predict outputs for new inputs.
+22. Overfitting: the model has memorised the training data and does not generalise to unseen data.
+23. A statistical method that estimates the relationship between a dependent variable and one or more independent variables.
+24. Any two of: poor data quality or missing values, too little data, overfitting or underfitting, costly data collection, long training time.
+25. Any two of: disease prediction in healthcare, fraud detection in finance, recommendation systems in e-commerce, demand forecasting.
+26. Structured data has a fixed schema in rows and columns (SQL tables, spreadsheets); semi-structured data has tags or markers but no fixed table (JSON, XML, HTML).
+27. Detect with z-score, the IQR rule, box plots or scatter plots; handle by removing (trimming), capping, or imputing.
+28. Cleaning and transforming raw data (missing values, errors, scaling, encoding) into a form a model can use.
+29. K-NN is based on distance, so features with larger scales dominate the distance unless all features are normalised.
+30. By grouping values into bins or intervals, e.g. ages 0-12 Child, 13-59 Adult, 60+ Senior.
+31. The number of clusters, chosen before running the algorithm.
+32. Any three of: K in K-NN, learning rate, number of trees or estimators, maximum depth, batch size.
+33. An optimisation algorithm that minimises a cost function by repeatedly stepping in the direction of steepest descent.
+34. The best classifier has the widest margin with no points inside the margin; narrow margins or points inside the margin mean a weaker classifier.
+35. It maps the data into a higher-dimensional space where a linear boundary can separate the classes, giving a non-linear boundary in the original space.

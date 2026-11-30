@@ -1,0 +1,106 @@
+rules_version = '2';
+
+// RedPen Firestore rules (plan 9.1, 9.2).
+// Firestore holds ONLY public material (schemes, concept names) and aggregate counts.
+// No names, roll numbers, transcripts, images, evidence quotes or notes. Ever.
+// Every write is shape-checked: unknown fields are rejected.
+
+service cloud.firestore {
+  match /databases/{database}/documents {
+
+    function signedIn() { return request.auth != null; }
+    function memberPath(sid) { return /databases/$(database)/documents/schools/$(sid)/members/$(request.auth.uid); }
+    function isMember(sid) { return signedIn() && exists(memberPath(sid)); }
+    function role(sid) { return get(memberPath(sid)).data.role; }
+    function canWrite(sid) { return isMember(sid) && role(sid) in ['teacher', 'hod']; }
+    function data() { return request.resource.data; }
+
+    function isCount(v) { return v is int && v >= 0; }
+    function str(v, max) { return v is string && v.size() <= max; }
+
+    // Join codes: readable one at a time by someone who already knows the code; never listable.
+    // Created by the seed script (Admin SDK), not by clients.
+    match /joinCodes/{code} {
+      allow get: if signedIn();
+      allow list, write: if false;
+    }
+
+    match /schools/{sid} {
+      allow read: if isMember(sid);
+      allow write: if false; // seed script only
+
+      // A user joins a school by presenting a valid join code; the code fixes the role.
+      match /members/{uid} {
+        allow read: if isMember(sid);
+        allow create: if signedIn()
+          && uid == request.auth.uid
+          && data().keys().hasOnly(['role', 'displayName', 'joinCode'])
+          && str(data().displayName, 80)
+          && str(data().joinCode, 40)
+          && get(/databases/$(database)/documents/joinCodes/$(data().joinCode)).data.sid == sid
+          && get(/databases/$(database)/documents/joinCodes/$(data().joinCode)).data.role == data().role;
+        allow update, delete: if false;
+      }
+
+      // Public concept catalogue.
+      match /concepts/{conceptKey} {
+        allow read: if isMember(sid);
+        allow create, update: if canWrite(sid)
+          && data().keys().hasOnly(['subject', 'chapter', 'name'])
+          && str(data().subject, 100) && str(data().chapter, 200) && str(data().name, 200);
+        allow delete: if false;
+      }
+
+      // Tests and their (public) marking schemes.
+      match /tests/{tid} {
+        allow read: if isMember(sid);
+        allow create, update: if canWrite(sid)
+          && data().keys().hasOnly(['classId', 'section', 'subject', 'chapter', 'date', 'scheme'])
+          && str(data().classId, 40) && str(data().section, 20)
+          && str(data().subject, 100) && str(data().chapter, 200)
+          && data().date is string && data().date.matches('^[0-9]{4}-[0-9]{2}-[0-9]{2}$')
+          && data().scheme is list && data().scheme.size() <= 60;
+        allow delete: if false;
+
+        // Aggregate counts only. Groups under 5 students must be suppressed with no counts (hard rule 4).
+        match /conceptStats/{conceptKey} {
+          allow read: if isMember(sid);
+          allow create, update: if canWrite(sid)
+            && data().keys().hasOnly(['n', 'got', 'missing', 'partial', 'mixup', 'calcSlip', 'mixups', 'suppressed'])
+            && data().keys().hasAll(['n', 'got', 'missing', 'partial', 'mixup', 'calcSlip', 'mixups', 'suppressed'])
+            && isCount(data().n) && isCount(data().got) && isCount(data().missing)
+            && isCount(data().partial) && isCount(data().mixup) && isCount(data().calcSlip)
+            && data().mixups is map && data().mixups.size() <= 10
+            && data().suppressed is bool
+            && (
+              (data().suppressed == true
+                && data().n == 0 && data().got == 0 && data().missing == 0
+                && data().partial == 0 && data().mixup == 0 && data().calcSlip == 0
+                && data().mixups.size() == 0)
+              ||
+              (data().suppressed == false
+                && data().n >= 5
+                && data().got + data().missing + data().partial + data().mixup + data().calcSlip == data().n)
+            );
+          allow delete: if false;
+        }
+      }
+
+      // P1, optional: pseudonymous per-student skill counts keyed by SHA-256(schoolSecret + rollNo).
+      match /studentSkills/{studentKey} {
+        allow read: if isMember(sid);
+        allow create, update: if canWrite(sid)
+          && studentKey.matches('^[0-9a-f]{64}$')
+          && data().keys().hasOnly(['bySkill', 'tests'])
+          && data().bySkill is map && data().bySkill.size() <= 6
+          && isCount(data().tests);
+        allow delete: if false;
+      }
+    }
+
+    // Everything else is closed.
+    match /{document=**} {
+      allow read, write: if false;
+    }
+  }
+}

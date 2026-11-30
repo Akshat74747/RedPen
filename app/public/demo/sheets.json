@@ -1,0 +1,38 @@
+[
+ {
+  "id": "Synthetic_1",
+  "name": "Asha Verma",
+  "roll": "DS-07",
+  "pages": [
+   "demo/sheets/Synthetic_1/page_1.jpg",
+   "demo/sheets/Synthetic_1/page_2.jpg"
+  ]
+ },
+ {
+  "id": "Synthetic_2",
+  "name": "Rohan Iyer",
+  "roll": "DS-15",
+  "pages": [
+   "demo/sheets/Synthetic_2/page_1.jpg",
+   "demo/sheets/Synthetic_2/page_2.jpg"
+  ]
+ },
+ {
+  "id": "Synthetic_3",
+  "name": "Meera Nair",
+  "roll": "DS-22",
+  "pages": [
+   "demo/sheets/Synthetic_3/page_1.jpg",
+   "demo/sheets/Synthetic_3/page_2.jpg"
+  ]
+ },
+ {
+  "id": "Synthetic_4",
+  "name": "Kabir Shah",
+  "roll": "DS-31",
+  "pages": [
+   "demo/sheets/Synthetic_4/page_1.jpg",
+   "demo/sheets/Synthetic_4/page_2.jpg"
+  ]
+ }
+]

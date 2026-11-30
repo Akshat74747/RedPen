@@ -1,0 +1,32 @@
+# Internal planning notes: not for the public repo
+plan.md
+
+# Secrets and local config
+.env
+.env.*
+!.env.example
+*.local
+serviceAccount*.json
+*-firebase-adminsdk-*.json
+
+# Build / deps
+node_modules/
+dist/
+.firebase/
+*.log
+firebase-debug.log*
+firestore-debug.log*
+ui-debug.log*
+
+# Real handwriting photos stay out of git; only developer-written synthetic fixtures go in app/tests/fixtures
+samples-private/
+
+# Third-party student exam dataset: real student work, contains real names/IDs. Local evaluation only, never commit.
+/A Dataset of Digitized Student Examination Papers,/
+
+# Derived from the Mendeley dataset: keep out of the public repo until its license is confirmed
+demo/question-paper-data-science-unit1.*
+demo/generated-scheme*.json
+
+# Local evaluation outputs
+demo/synthetic-sheets/eval-results/

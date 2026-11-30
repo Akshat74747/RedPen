@@ -1,0 +1,58 @@
+{
+ "Synthetic_1": [
+  {
+   "file": "Synthetic_1/page_1.jpg",
+   "w": 724,
+   "h": 1024,
+   "ink": 1.0
+  },
+  {
+   "file": "Synthetic_1/page_2.jpg",
+   "w": 724,
+   "h": 1024,
+   "ink": 1.0
+  }
+ ],
+ "Synthetic_2": [
+  {
+   "file": "Synthetic_2/page_1.jpg",
+   "w": 724,
+   "h": 1024,
+   "ink": 1.0
+  },
+  {
+   "file": "Synthetic_2/page_2.jpg",
+   "w": 724,
+   "h": 1024,
+   "ink": 1.0
+  }
+ ],
+ "Synthetic_3": [
+  {
+   "file": "Synthetic_3/page_1.jpg",
+   "w": 724,
+   "h": 1024,
+   "ink": 1.0
+  },
+  {
+   "file": "Synthetic_3/page_2.jpg",
+   "w": 724,
+   "h": 1024,
+   "ink": 1.0
+  }
+ ],
+ "Synthetic_4": [
+  {
+   "file": "Synthetic_4/page_1.jpg",
+   "w": 724,
+   "h": 1024,
+   "ink": 1.0
+  },
+  {
+   "file": "Synthetic_4/page_2.jpg",
+   "w": 724,
+   "h": 1024,
+   "ink": 1.0
+  }
+ ]
+}

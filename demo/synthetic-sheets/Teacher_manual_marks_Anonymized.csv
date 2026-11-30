@@ -1,0 +1,5 @@
+Student_ID,Student_Name,MCQ mark,2 marks,total,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20,21,22,23,24,25,26,27,28,29,30,31,32,33,34,35
+Synthetic_1,Fictional,18,30.0,48.0,B,C,A,C,B,A,B,C,A,B,B,C,B,C,B,D,B,C,B,B,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2
+Synthetic_2,Fictional,12,16.0,28.0,D,C,A,A,B,A,B,C,A,A,B,C,B,C,A,C,A,C,A,C,1,1,1,2,2,1,1,NC,1,1,2,1,NC,1,1
+Synthetic_3,Fictional,7,4.0,11.0,A,B,B,C,B,B,A,B,A,A,A,C,A,C,A,A,A,B,A,B,0,0,0,1,1,0,0,1,NC,0,0,0,1,NC,NC
+Synthetic_4,Fictional,17,30.0,47.0,B,C,D,C,B,A,A,C,A,B,B,D,B,C,B,C,B,C,A,B,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2

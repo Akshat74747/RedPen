@@ -1,0 +1,140 @@
+Data Science: Unit Test 1
+Maximum marks: 50. Time: 90 minutes.
+
+Part I: Multiple Choice (1 mark each). Write the question number and the letter of your answer.
+
+1. Which of these is an assumption made by linear regression?
+A. Strong correlation between the predictors
+B. Little or no autocorrelation in the errors
+C. Error variance that grows with the prediction
+D. All of the above
+
+2. For a well-fitted linear regression model, the residuals add up to:
+A. A large positive number
+B. Their smallest possible absolute value
+C. Zero
+D. It cannot be known
+
+3. Which distance measure counts the positions at which two equal-length strings differ?
+A. Hamming distance
+B. Euclidean distance
+C. Manhattan distance
+D. Cosine distance
+
+4. Supervised learning problems are usually divided into:
+A. Classification only
+B. Regression only
+C. Classification and regression
+D. Neither
+
+5. Which method builds many decision trees and combines their votes?
+A. Support vector machine
+B. Random forest
+C. K-nearest neighbours
+D. Linear regression
+
+6. Combining several models (for example by bagging or boosting) to make one prediction is called:
+A. Ensemble learning
+B. Clustering
+C. Dimensionality reduction
+D. Feature scaling
+
+7. For a perfect classifier, how many wrong predictions appear in its confusion matrix?
+A. Zero
+B. One
+C. Half of them
+D. It depends on the data
+
+8. Which chart best shows how two continuous variables move together?
+A. Pie chart
+B. Box plot
+C. Scatter plot
+D. Bar chart
+
+9. In a scatter plot, each observation is drawn as a:
+A. Point
+B. Line
+C. Bar
+D. Shaded area
+
+10. Which average changes the most when an extreme value is added?
+A. Median
+B. Mean
+C. Mode
+D. Range
+
+11. The output of a regression model is usually:
+A. A class label
+B. A real number
+C. True or false
+D. A picture
+
+12. Choosing the most useful input variables for a model is called:
+A. Data cleaning
+B. Sampling
+C. Feature selection
+D. Normalisation
+
+13. To predict a continuous value such as a house price, we use:
+A. Classification
+B. Regression
+C. Clustering
+D. Association rules
+
+14. Data recorded at regular time intervals, such as daily temperature, is called:
+A. Cross-sectional data
+B. Binary data
+C. A time series
+D. Categorical data
+
+15. Which of these is a classification algorithm even though its name says regression?
+A. Linear regression
+B. Logistic regression
+C. Ridge regression
+D. Polynomial regression
+
+16. A hyperparameter is:
+A. A label in the data
+B. An input feature
+C. A setting chosen before training starts
+D. A weight learned during training
+
+17. True or false: logistic regression is used to predict a continuous value.
+A. True
+B. False
+
+18. In a confusion matrix, the correct predictions are found:
+A. In the first row
+B. Above the diagonal
+C. On the main diagonal
+D. In the last column
+
+19. Precision is calculated as:
+A. TP / (TP + FN)
+B. TP / (TP + FP)
+C. TN / (TN + FP)
+D. (TP + TN) / total
+
+20. In an SVM, the training points closest to the separating boundary are called:
+A. Outliers
+B. Support vectors
+C. Centroids
+D. Leaf nodes
+
+Part II: Short answers (2 marks each). Answer in two to four sentences.
+
+21. What is supervised learning?
+22. A model scores 99% accuracy on its training data but only 30% on new test data. What is going wrong?
+23. What is regression analysis?
+24. Describe two major challenges in machine learning.
+25. Give two real-world applications of data science.
+26. How is structured data different from semi-structured data?
+27. How can outliers in a dataset be detected and handled?
+28. What is data pre-processing?
+29. Why must features be normalised before using K-nearest neighbours?
+30. How is a continuous attribute discretised? Give an example.
+31. What does K stand for in K-means clustering?
+32. Name three hyperparameters used in machine learning.
+33. What is gradient descent?
+34. Three SVM classifiers are drawn with different margins. How would you compare them?
+35. How does the radial basis function (RBF) kernel help an SVM?

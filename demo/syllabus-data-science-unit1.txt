@@ -1,0 +1,34 @@
+Introduction to Data Science and Machine Learning (Unit 1)
+
+1. What data science is
+Data science combines statistics, programming and domain knowledge to turn raw data into decisions. Typical applications include disease prediction in healthcare, fraud detection in finance, recommendation systems in e-commerce, demand forecasting in transport and logistics.
+
+2. Types of data
+Structured data is organised in rows and columns with a fixed schema (relational tables, spreadsheets, CSV files). Semi-structured data carries tags or markers but no fixed grid (JSON, XML, HTML). Unstructured data has no predefined model (free text, images, audio).
+
+3. Data pre-processing
+Pre-processing prepares raw data for modelling: handling missing values (deletion, mean/median imputation), removing duplicates and inconsistent records, encoding categorical variables, scaling features (min-max normalisation, standardisation) and discretising continuous attributes into bins or intervals (equal-width, equal-frequency, domain-based such as age groups Child/Adult/Senior).
+
+4. Outliers
+Outliers are observations far from the rest of the data. Detection: z-score, interquartile range (IQR) rule, box plots, scatter plots. Handling: trimming (removal), capping/winsorising, or imputation.
+
+5. Exploratory data analysis and visualisation
+Measures of central tendency (mean, median, mode) and their sensitivity to outliers. Scatter plots show the relationship between two continuous variables; each observation is a point. Bar charts, histograms and box plots. Time series data is recorded at regular time intervals.
+
+6. Supervised learning
+Models learn from labelled examples with known inputs and outputs. Classification predicts a category; regression predicts a continuous real value. Regression analysis estimates the relationship between a dependent variable and one or more independent variables. Linear regression assumptions: linearity, little or no multicollinearity, little or no autocorrelation, homoscedasticity; residuals of a fitted model sum to zero. Logistic regression is a classification algorithm.
+
+7. Distance-based methods
+Euclidean, Manhattan and Minkowski distances for numeric features; Hamming distance for categorical strings of equal length. K-Nearest Neighbours (K-NN) classifies by majority vote of the K closest points; features must be normalised because features with larger scales dominate the distance.
+
+8. Unsupervised learning
+K-Means clustering partitions data into K predefined clusters by minimising within-cluster distance to centroids.
+
+9. Model evaluation
+Training versus testing performance. Overfitting: very high training accuracy but poor test accuracy because the model memorised the training data and fails to generalise. Underfitting: poor performance on both. Confusion matrix: correct predictions lie on the main diagonal; precision = TP / (TP + FP); recall = TP / (TP + FN). Challenges in machine learning: poor data quality and missing values, insufficient data, overfitting and underfitting, costly data collection, time-consuming training.
+
+10. Ensembles, hyperparameters and optimisation
+Ensemble learning combines several models (bagging, boosting, voting); random forest is an ensemble of decision trees. Hyperparameters are set before training (K in K-NN, learning rate, number of trees/estimators, maximum depth, batch size). Gradient descent is an optimisation algorithm that minimises a cost function by iteratively stepping in the direction of steepest descent.
+
+11. Support Vector Machines
+An SVM finds the hyperplane with the maximum margin between classes; the closest points are the support vectors. Comparing classifiers: a good boundary has a wide margin with no points inside the margin ("gutter"); a narrow margin or points inside it indicates a weaker classifier. Kernels: the radial basis function (RBF) kernel maps data into a higher-dimensional space so that a non-linear decision boundary can be found.

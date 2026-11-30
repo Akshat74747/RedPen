@@ -1,0 +1,1536 @@
+{
+  "summary": {
+    "model": "gemini-3.8-flash",
+    "seconds": 21.5,
+    "chunks": 4,
+    "questions": 35,
+    "points": 50,
+    "totalMarks": 50,
+    "withLookFor": 50,
+    "mcqKeyAgreement": "20/20",
+    "mcqWrong": [],
+    "issues": []
+  },
+  "scheme": [
+    {
+      "qNo": "1",
+      "maxMarks": 1,
+      "question": "Which of these is an assumption made by linear regression?\nA. Strong correlation between the predictors\nB. Little or no autocorrelation in the errors\nC. Error variance that grows with the prediction\nD. All of the above",
+      "answerKey": "B. Little or no autocorrelation in the errors",
+      "points": [
+        {
+          "id": "q1p1",
+          "text": "Selects option B (little or no autocorrelation in the errors).",
+          "marks": 1,
+          "conceptName": "Linear regression assumptions",
+          "conceptKey": "data-science:unit-1:linear-regression-assumptions",
+          "skill": "recall",
+          "mixups": [
+            {
+              "id": "q1p1m1",
+              "description": "A. Strong correlation between the predictors"
+            },
+            {
+              "id": "q1p1m2",
+              "description": "C. Error variance that grows with the prediction"
+            },
+            {
+              "id": "q1p1m3",
+              "description": "D. All of the above"
+            }
+          ],
+          "lookFor": [
+            "B",
+            "autocorrelation",
+            "little or no autocorrelation",
+            "option B"
+          ]
+        }
+      ]
+    },
+    {
+      "qNo": "2",
+      "maxMarks": 1,
+      "question": "For a well-fitted linear regression model, the residuals add up to:\nA. A large positive number\nB. Their smallest possible absolute value\nC. Zero\nD. It cannot be known",
+      "answerKey": "C. Zero",
+      "points": [
+        {
+          "id": "q2p1",
+          "text": "Selects option C (Zero).",
+          "marks": 1,
+          "conceptName": "Linear regression properties",
+          "conceptKey": "data-science:unit-1:linear-regression-properties",
+          "skill": "recall",
+          "mixups": [
+            {
+              "id": "q2p1m1",
+              "description": "B. Their smallest possible absolute value"
+            },
+            {
+              "id": "q2p1m2",
+              "description": "D. It cannot be known"
+            },
+            {
+              "id": "q2p1m3",
+              "description": "A. A large positive number"
+            }
+          ],
+          "lookFor": [
+            "C",
+            "Zero",
+            "sums to zero",
+            "option C"
+          ]
+        }
+      ]
+    },
+    {
+      "qNo": "3",
+      "maxMarks": 1,
+      "question": "Which distance measure counts the positions at which two equal-length strings differ?\nA. Hamming distance\nB. Euclidean distance\nC. Manhattan distance\nD. Cosine distance",
+      "answerKey": "A. Hamming distance",
+      "points": [
+        {
+          "id": "q3p1",
+          "text": "Selects option A (Hamming distance).",
+          "marks": 1,
+          "conceptName": "Distance-based methods",
+          "conceptKey": "data-science:unit-1:distance-based-methods",
+          "skill": "recall",
+          "mixups": [
+            {
+              "id": "q3p1m1",
+              "description": "B. Euclidean distance"
+            },
+            {
+              "id": "q3p1m2",
+              "description": "C. Manhattan distance"
+            },
+            {
+              "id": "q3p1m3",
+              "description": "D. Cosine distance"
+            }
+          ],
+          "lookFor": [
+            "A",
+            "Hamming distance",
+            "Hamming",
+            "option A"
+          ]
+        }
+      ]
+    },
+    {
+      "qNo": "4",
+      "maxMarks": 1,
+      "question": "Supervised learning problems are usually divided into:\nA. Classification only\nB. Regression only\nC. Classification and regression\nD. Neither",
+      "answerKey": "C. Classification and regression",
+      "points": [
+        {
+          "id": "q4p1",
+          "text": "Selects option C (Classification and regression).",
+          "marks": 1,
+          "conceptName": "Supervised learning",
+          "conceptKey": "data-science:unit-1:supervised-learning",
+          "skill": "recall",
+          "mixups": [
+            {
+              "id": "q4p1m1",
+              "description": "A. Classification only"
+            },
+            {
+              "id": "q4p1m2",
+              "description": "B. Regression only"
+            },
+            {
+              "id": "q4p1m3",
+              "description": "D. Neither"
+            }
+          ],
+          "lookFor": [
+            "C",
+            "Classification and regression",
+            "both classification and regression",
+            "option C"
+          ]
+        }
+      ]
+    },
+    {
+      "qNo": "5",
+      "maxMarks": 1,
+      "question": "Which method builds many decision trees and combines their votes?\nA. Support vector machine\nB. Random forest\nC. K-nearest neighbours\nD. Linear regression",
+      "answerKey": "B. Random forest",
+      "points": [
+        {
+          "id": "q5p1",
+          "text": "Selects option B (Random forest).",
+          "marks": 1,
+          "conceptName": "Ensemble learning",
+          "conceptKey": "data-science:unit-1:ensemble-learning",
+          "skill": "recall",
+          "mixups": [
+            {
+              "id": "q5p1m1",
+              "description": "A. Support vector machine"
+            },
+            {
+              "id": "q5p1m2",
+              "description": "C. K-nearest neighbours"
+            },
+            {
+              "id": "q5p1m3",
+              "description": "D. Linear regression"
+            }
+          ],
+          "lookFor": [
+            "B",
+            "Random forest",
+            "forest",
+            "option B"
+          ]
+        }
+      ]
+    },
+    {
+      "qNo": "6",
+      "maxMarks": 1,
+      "question": "Combining several models (for example by bagging or boosting) to make one prediction is called:\nA. Ensemble learning\nB. Clustering\nC. Dimensionality reduction\nD. Feature scaling",
+      "answerKey": "A. Ensemble learning",
+      "points": [
+        {
+          "id": "q6p1",
+          "text": "Selects option A (Ensemble learning).",
+          "marks": 1,
+          "conceptName": "Ensemble learning",
+          "conceptKey": "data-science:unit-1:ensemble-learning",
+          "skill": "recall",
+          "mixups": [
+            {
+              "id": "q6p1m1",
+              "description": "B. Clustering"
+            },
+            {
+              "id": "q6p1m2",
+              "description": "C. Dimensionality reduction"
+            },
+            {
+              "id": "q6p1m3",
+              "description": "D. Feature scaling"
+            }
+          ],
+          "lookFor": [
+            "A",
+            "Ensemble learning",
+            "Ensemble",
+            "option A"
+          ]
+        }
+      ]
+    },
+    {
+      "qNo": "7",
+      "maxMarks": 1,
+      "question": "For a perfect classifier, how many wrong predictions appear in its confusion matrix?\nA. Zero\nB. One\nC. Half of them\nD. It depends on the data",
+      "answerKey": "A. Zero",
+      "points": [
+        {
+          "id": "q7p1",
+          "text": "Selects option A (Zero).",
+          "marks": 1,
+          "conceptName": "Model evaluation",
+          "conceptKey": "data-science:unit-1:model-evaluation",
+          "skill": "recall",
+          "mixups": [
+            {
+              "id": "q7p1m1",
+              "description": "D. It depends on the data"
+            },
+            {
+              "id": "q7p1m2",
+              "description": "B. One"
+            },
+            {
+              "id": "q7p1m3",
+              "description": "C. Half of them"
+            }
+          ],
+          "lookFor": [
+            "A",
+            "Zero",
+            "none",
+            "option A"
+          ]
+        }
+      ]
+    },
+    {
+      "qNo": "8",
+      "maxMarks": 1,
+      "question": "Which chart best shows how two continuous variables move together?\nA. Pie chart\nB. Box plot\nC. Scatter plot\nD. Bar chart",
+      "answerKey": "C. Scatter plot",
+      "points": [
+        {
+          "id": "q8p1",
+          "text": "Selects option C (Scatter plot).",
+          "marks": 1,
+          "conceptName": "Exploratory data analysis and visualisation",
+          "conceptKey": "data-science:unit-1:exploratory-data-analysis-and-visualisation",
+          "skill": "recall",
+          "mixups": [
+            {
+              "id": "q8p1m1",
+              "description": "B. Box plot"
+            },
+            {
+              "id": "q8p1m2",
+              "description": "D. Bar chart"
+            },
+            {
+              "id": "q8p1m3",
+              "description": "A. Pie chart"
+            }
+          ],
+          "lookFor": [
+            "C",
+            "Scatter plot",
+            "scatter",
+            "option C"
+          ]
+        }
+      ]
+    },
+    {
+      "qNo": "9",
+      "maxMarks": 1,
+      "question": "In a scatter plot, each observation is drawn as a:\nA. Point\nB. Line\nC. Bar\nD. Shaded area",
+      "answerKey": "A. Point",
+      "points": [
+        {
+          "id": "q9p1",
+          "text": "Selects option A (Point).",
+          "marks": 1,
+          "conceptName": "Exploratory data analysis and visualisation",
+          "conceptKey": "data-science:unit-1:exploratory-data-analysis-and-visualisation",
+          "skill": "recall",
+          "mixups": [
+            {
+              "id": "q9p1m1",
+              "description": "B. Line"
+            },
+            {
+              "id": "q9p1m2",
+              "description": "C. Bar"
+            },
+            {
+              "id": "q9p1m3",
+              "description": "D. Shaded area"
+            }
+          ],
+          "lookFor": [
+            "A",
+            "Point",
+            "dot",
+            "option A"
+          ]
+        }
+      ]
+    },
+    {
+      "qNo": "10",
+      "maxMarks": 1,
+      "question": "Which average changes the most when an extreme value is added?\nA. Median\nB. Mean\nC. Mode\nD. Range",
+      "answerKey": "B. Mean",
+      "points": [
+        {
+          "id": "q10p1",
+          "text": "Identify that the mean is the average most sensitive to extreme values (outliers).",
+          "marks": 1,
+          "conceptName": "Sensitivity of measures of central tendency to outliers",
+          "conceptKey": "data-science:unit-1:sensitivity-of-measures-of-central-tendency-to-outliers",
+          "skill": "recall",
+          "mixups": [
+            {
+              "id": "q10p1m1",
+              "description": "A. Median"
+            },
+            {
+              "id": "q10p1m2",
+              "description": "D. Range"
+            },
+            {
+              "id": "q10p1m3",
+              "description": "C. Mode"
+            }
+          ],
+          "lookFor": [
+            "B",
+            "Mean",
+            "B. Mean"
+          ]
+        }
+      ]
+    },
+    {
+      "qNo": "11",
+      "maxMarks": 1,
+      "question": "The output of a regression model is usually:\nA. A class label\nB. A real number\nC. True or false\nD. A picture",
+      "answerKey": "B. A real number",
+      "points": [
+        {
+          "id": "q11p1",
+          "text": "Identify that regression models output continuous real values.",
+          "marks": 1,
+          "conceptName": "Supervised learning: regression",
+          "conceptKey": "data-science:unit-1:supervised-learning-regression",
+          "skill": "recall",
+          "mixups": [
+            {
+              "id": "q11p1m1",
+              "description": "A. A class label"
+            },
+            {
+              "id": "q11p1m2",
+              "description": "C. True or false"
+            }
+          ],
+          "lookFor": [
+            "B",
+            "A real number",
+            "B. A real number"
+          ]
+        }
+      ]
+    },
+    {
+      "qNo": "12",
+      "maxMarks": 1,
+      "question": "Choosing the most useful input variables for a model is called:\nA. Data cleaning\nB. Sampling\nC. Feature selection\nD. Normalisation",
+      "answerKey": "C. Feature selection",
+      "points": [
+        {
+          "id": "q12p1",
+          "text": "Identify feature selection as the process of selecting the most useful input variables.",
+          "marks": 1,
+          "conceptName": "Data pre-processing",
+          "conceptKey": "data-science:unit-1:data-pre-processing",
+          "skill": "recall",
+          "mixups": [
+            {
+              "id": "q12p1m1",
+              "description": "A. Data cleaning"
+            },
+            {
+              "id": "q12p1m2",
+              "description": "D. Normalisation"
+            },
+            {
+              "id": "q12p1m3",
+              "description": "B. Sampling"
+            }
+          ],
+          "lookFor": [
+            "C",
+            "Feature selection",
+            "C. Feature selection"
+          ]
+        }
+      ]
+    },
+    {
+      "qNo": "13",
+      "maxMarks": 1,
+      "question": "To predict a continuous value such as a house price, we use:\nA. Classification\nB. Regression\nC. Clustering\nD. Association rules",
+      "answerKey": "B. Regression",
+      "points": [
+        {
+          "id": "q13p1",
+          "text": "Identify regression as the learning task used to predict continuous outcomes.",
+          "marks": 1,
+          "conceptName": "Supervised learning: regression",
+          "conceptKey": "data-science:unit-1:supervised-learning-regression",
+          "skill": "recall",
+          "mixups": [
+            {
+              "id": "q13p1m1",
+              "description": "A. Classification"
+            },
+            {
+              "id": "q13p1m2",
+              "description": "C. Clustering"
+            }
+          ],
+          "lookFor": [
+            "B",
+            "Regression",
+            "B. Regression"
+          ]
+        }
+      ]
+    },
+    {
+      "qNo": "14",
+      "maxMarks": 1,
+      "question": "Data recorded at regular time intervals, such as daily temperature, is called:\nA. Cross-sectional data\nB. Binary data\nC. A time series\nD. Categorical data",
+      "answerKey": "C. A time series",
+      "points": [
+        {
+          "id": "q14p1",
+          "text": "Identify that data collected over regular intervals of time is time series data.",
+          "marks": 1,
+          "conceptName": "Time series data",
+          "conceptKey": "data-science:unit-1:time-series-data",
+          "skill": "recall",
+          "mixups": [
+            {
+              "id": "q14p1m1",
+              "description": "A. Cross-sectional data"
+            },
+            {
+              "id": "q14p1m2",
+              "description": "D. Categorical data"
+            }
+          ],
+          "lookFor": [
+            "C",
+            "A time series",
+            "C. A time series"
+          ]
+        }
+      ]
+    },
+    {
+      "qNo": "15",
+      "maxMarks": 1,
+      "question": "Which of these is a classification algorithm even though its name says regression?\nA. Linear regression\nB. Logistic regression\nC. Ridge regression\nD. Polynomial regression",
+      "answerKey": "B. Logistic regression",
+      "points": [
+        {
+          "id": "q15p1",
+          "text": "Recall that logistic regression is used for classification.",
+          "marks": 1,
+          "conceptName": "Logistic regression",
+          "conceptKey": "data-science:unit-1:logistic-regression",
+          "skill": "recall",
+          "mixups": [
+            {
+              "id": "q15p1m1",
+              "description": "A. Linear regression"
+            },
+            {
+              "id": "q15p1m2",
+              "description": "C. Ridge regression"
+            },
+            {
+              "id": "q15p1m3",
+              "description": "D. Polynomial regression"
+            }
+          ],
+          "lookFor": [
+            "B",
+            "Logistic regression",
+            "B. Logistic regression"
+          ]
+        }
+      ]
+    },
+    {
+      "qNo": "16",
+      "maxMarks": 1,
+      "question": "A hyperparameter is:\nA. A label in the data\nB. An input feature\nC. A setting chosen before training starts\nD. A weight learned during training",
+      "answerKey": "C. A setting chosen before training starts",
+      "points": [
+        {
+          "id": "q16p1",
+          "text": "Identify that hyperparameters are configurations set prior to model training.",
+          "marks": 1,
+          "conceptName": "Hyperparameters",
+          "conceptKey": "data-science:unit-1:hyperparameters",
+          "skill": "recall",
+          "mixups": [
+            {
+              "id": "q16p1m1",
+              "description": "D. A weight learned during training"
+            },
+            {
+              "id": "q16p1m2",
+              "description": "B. An input feature"
+            }
+          ],
+          "lookFor": [
+            "C",
+            "chosen before training starts",
+            "C. A setting chosen before training starts"
+          ]
+        }
+      ]
+    },
+    {
+      "qNo": "17",
+      "maxMarks": 1,
+      "question": "True or false: logistic regression is used to predict a continuous value.\nA. True\nB. False",
+      "answerKey": "B. False",
+      "points": [
+        {
+          "id": "q17p1",
+          "text": "State that the statement is false because logistic regression predicts categorical/discrete labels.",
+          "marks": 1,
+          "conceptName": "Logistic regression",
+          "conceptKey": "data-science:unit-1:logistic-regression",
+          "skill": "recall",
+          "mixups": [
+            {
+              "id": "q17p1m1",
+              "description": "A. True"
+            }
+          ],
+          "lookFor": [
+            "B",
+            "False",
+            "B. False"
+          ]
+        }
+      ]
+    },
+    {
+      "qNo": "18",
+      "maxMarks": 1,
+      "question": "In a confusion matrix, the correct predictions are found:\nA. In the first row\nB. Above the diagonal\nC. On the main diagonal\nD. In the last column",
+      "answerKey": "C. On the main diagonal",
+      "points": [
+        {
+          "id": "q18p1",
+          "text": "Recall that correct classifications lie along the main diagonal of a confusion matrix.",
+          "marks": 1,
+          "conceptName": "Confusion matrix",
+          "conceptKey": "data-science:unit-1:confusion-matrix",
+          "skill": "recall",
+          "mixups": [
+            {
+              "id": "q18p1m1",
+              "description": "B. Above the diagonal"
+            },
+            {
+              "id": "q18p1m2",
+              "description": "A. In the first row"
+            },
+            {
+              "id": "q18p1m3",
+              "description": "D. In the last column"
+            }
+          ],
+          "lookFor": [
+            "C",
+            "On the main diagonal",
+            "main diagonal"
+          ]
+        }
+      ]
+    },
+    {
+      "qNo": "19",
+      "maxMarks": 1,
+      "question": "Precision is calculated as:\nA. TP / (TP + FN)\nB. TP / (TP + FP)\nC. TN / (TN + FP)\nD. (TP + TN) / total",
+      "answerKey": "B. TP / (TP + FP)",
+      "points": [
+        {
+          "id": "q19p1",
+          "text": "Identify correct precision formula",
+          "marks": 1,
+          "conceptName": "Model evaluation",
+          "conceptKey": "data-science:unit-1:model-evaluation",
+          "skill": "recall",
+          "mixups": [
+            {
+              "id": "q19p1m1",
+              "description": "A. TP / (TP + FN)"
+            },
+            {
+              "id": "q19p1m2",
+              "description": "D. (TP + TN) / total"
+            },
+            {
+              "id": "q19p1m3",
+              "description": "C. TN / (TN + FP)"
+            }
+          ],
+          "lookFor": [
+            "TP / (TP + FP)",
+            "option B",
+            "B"
+          ]
+        }
+      ]
+    },
+    {
+      "qNo": "20",
+      "maxMarks": 1,
+      "question": "In an SVM, the training points closest to the separating boundary are called:\nA. Outliers\nB. Support vectors\nC. Centroids\nD. Leaf nodes",
+      "answerKey": "B. Support vectors",
+      "points": [
+        {
+          "id": "q20p1",
+          "text": "Identify support vectors",
+          "marks": 1,
+          "conceptName": "Support Vector Machines",
+          "conceptKey": "data-science:unit-1:support-vector-machines",
+          "skill": "recall",
+          "mixups": [
+            {
+              "id": "q20p1m1",
+              "description": "A. Outliers"
+            },
+            {
+              "id": "q20p1m2",
+              "description": "C. Centroids"
+            },
+            {
+              "id": "q20p1m3",
+              "description": "D. Leaf nodes"
+            }
+          ],
+          "lookFor": [
+            "Support vectors",
+            "option B",
+            "B"
+          ]
+        }
+      ]
+    },
+    {
+      "qNo": "21",
+      "maxMarks": 2,
+      "question": "What is supervised learning?",
+      "answerKey": "Supervised learning is a type of machine learning where models are trained on labelled examples with known inputs and target outputs. The model learns to map inputs to outputs to perform tasks like classification or continuous value regression.",
+      "points": [
+        {
+          "id": "q21p1",
+          "text": "Mentions learning from labelled examples or known input-output pairs",
+          "marks": 1,
+          "conceptName": "Supervised learning",
+          "conceptKey": "data-science:unit-1:supervised-learning",
+          "skill": "explain",
+          "mixups": [
+            {
+              "id": "q21p1m1",
+              "description": "Confusing with unsupervised learning having unlabelled data"
+            },
+            {
+              "id": "q21p1m2",
+              "description": "Stating it learns without target labels"
+            }
+          ],
+          "lookFor": [
+            "labelled data",
+            "labeled examples",
+            "known inputs and outputs",
+            "input output pairs"
+          ]
+        },
+        {
+          "id": "q21p2",
+          "text": "Identifies the goal or task types (mapping inputs to outputs / classification or regression)",
+          "marks": 1,
+          "conceptName": "Supervised learning",
+          "conceptKey": "data-science:unit-1:supervised-learning",
+          "skill": "explain",
+          "mixups": [
+            {
+              "id": "q21p2m1",
+              "description": "Stating it only clusters data"
+            },
+            {
+              "id": "q21p2m2",
+              "description": "Confusing classification with clustering"
+            }
+          ],
+          "lookFor": [
+            "predict output",
+            "classification or regression",
+            "predict continuous or category",
+            "map inputs to targets"
+          ]
+        }
+      ]
+    },
+    {
+      "qNo": "22",
+      "maxMarks": 2,
+      "question": "A model scores 99% accuracy on its training data but only 30% on new test data. What is going wrong?",
+      "answerKey": "The model is suffering from overfitting. It has memorised the training data and noise instead of learning general patterns, causing it to fail to generalise to unseen test data.",
+      "points": [
+        {
+          "id": "q22p1",
+          "text": "Names the issue as overfitting",
+          "marks": 1,
+          "conceptName": "Model evaluation",
+          "conceptKey": "data-science:unit-1:model-evaluation",
+          "skill": "recall",
+          "mixups": [
+            {
+              "id": "q22p1m1",
+              "description": "Calling it underfitting"
+            },
+            {
+              "id": "q22p1m2",
+              "description": "Attributing purely to poor test data quality"
+            }
+          ],
+          "lookFor": [
+            "overfitting",
+            "model is overfitted",
+            "overfit"
+          ]
+        },
+        {
+          "id": "q22p2",
+          "text": "Explains cause: memorised training data and fails to generalise to new data",
+          "marks": 1,
+          "conceptName": "Model evaluation",
+          "conceptKey": "data-science:unit-1:model-evaluation",
+          "skill": "explain",
+          "mixups": [
+            {
+              "id": "q22p2m1",
+              "description": "Saying model is too simple"
+            },
+            {
+              "id": "q22p2m2",
+              "description": "Stating learning rate is too high"
+            }
+          ],
+          "lookFor": [
+            "fails to generalise",
+            "memorised training data",
+            "does not generalise well",
+            "learned noise"
+          ]
+        }
+      ]
+    },
+    {
+      "qNo": "23",
+      "maxMarks": 2,
+      "question": "What is regression analysis?",
+      "answerKey": "Regression analysis is a statistical and machine learning technique used to estimate the relationship between a dependent variable and one or more independent variables. It is used to predict continuous numeric outcomes.",
+      "points": [
+        {
+          "id": "q23p1",
+          "text": "Mentions estimating relationship between dependent and independent variables",
+          "marks": 1,
+          "conceptName": "Supervised learning",
+          "conceptKey": "data-science:unit-1:supervised-learning",
+          "skill": "explain",
+          "mixups": [
+            {
+              "id": "q23p1m1",
+              "description": "Describing it as grouping similar items"
+            },
+            {
+              "id": "q23p1m2",
+              "description": "Confusing dependent with independent variables"
+            }
+          ],
+          "lookFor": [
+            "relationship between variables",
+            "dependent and independent variables",
+            "relation between input output"
+          ]
+        },
+        {
+          "id": "q23p2",
+          "text": "Mentions predicting a continuous or real-valued output",
+          "marks": 1,
+          "conceptName": "Supervised learning",
+          "conceptKey": "data-science:unit-1:supervised-learning",
+          "skill": "explain",
+          "mixups": [
+            {
+              "id": "q23p2m1",
+              "description": "Saying it predicts discrete classes"
+            },
+            {
+              "id": "q23p2m2",
+              "description": "Confusing regression with classification"
+            }
+          ],
+          "lookFor": [
+            "continuous real value",
+            "predict continuous outcome",
+            "numeric value prediction",
+            "predicting numbers"
+          ]
+        }
+      ]
+    },
+    {
+      "qNo": "24",
+      "maxMarks": 2,
+      "question": "Describe two major challenges in machine learning.",
+      "answerKey": "Two major challenges are: 1. Poor data quality or missing values, which can lead to biased or inaccurate models. 2. Overfitting or underfitting, where a model fails to generalise to unseen data.",
+      "points": [
+        {
+          "id": "q24p1",
+          "text": "First challenge stated and briefly described (e.g. data quality/missing values, insufficient data, overfitting/underfitting, costly data collection, long training time)",
+          "marks": 1,
+          "conceptName": "Model evaluation",
+          "conceptKey": "data-science:unit-1:model-evaluation",
+          "skill": "explain",
+          "mixups": [
+            {
+              "id": "q24p1m1",
+              "description": "Giving general programming bugs"
+            },
+            {
+              "id": "q24p1m2",
+              "description": "Vague answers like 'math is hard'"
+            }
+          ],
+          "lookFor": [
+            "poor data quality",
+            "missing values",
+            "overfitting and underfitting",
+            "insufficient data"
+          ]
+        },
+        {
+          "id": "q24p2",
+          "text": "Second distinct challenge stated and briefly described",
+          "marks": 1,
+          "conceptName": "Model evaluation",
+          "conceptKey": "data-science:unit-1:model-evaluation",
+          "skill": "explain",
+          "mixups": [
+            {
+              "id": "q24p2m1",
+              "description": "Repeating the first point with different words"
+            },
+            {
+              "id": "q24p2m2",
+              "description": "Stating hardware issues without context"
+            }
+          ],
+          "lookFor": [
+            "costly data collection",
+            "time consuming training",
+            "lack of training data",
+            "high computational cost"
+          ]
+        }
+      ]
+    },
+    {
+      "qNo": "25",
+      "maxMarks": 2,
+      "question": "Give two real-world applications of data science.",
+      "answerKey": "Two real-world applications include: 1. Disease prediction in healthcare to assist diagnosis. 2. Fraud detection in finance to identify suspicious transactions.",
+      "points": [
+        {
+          "id": "q25p1",
+          "text": "First valid real-world application (e.g., healthcare disease prediction, finance fraud detection, e-commerce recommendations, transport demand forecasting)",
+          "marks": 1,
+          "conceptName": "What data science is",
+          "conceptKey": "data-science:unit-1:what-data-science-is",
+          "skill": "recall",
+          "mixups": [
+            {
+              "id": "q25p1m1",
+              "description": "Giving an algorithm name instead of an application"
+            },
+            {
+              "id": "q25p1m2",
+              "description": "Listing data science tasks like cleaning data"
+            }
+          ],
+          "lookFor": [
+            "disease prediction in healthcare",
+            "fraud detection in finance",
+            "healthcare diagnosis",
+            "fraud detection"
+          ]
+        },
+        {
+          "id": "q25p2",
+          "text": "Second valid real-world application from a distinct domain",
+          "marks": 1,
+          "conceptName": "What data science is",
+          "conceptKey": "data-science:unit-1:what-data-science-is",
+          "skill": "recall",
+          "mixups": [
+            {
+              "id": "q25p2m1",
+              "description": "Repeating first domain"
+            },
+            {
+              "id": "q25p2m2",
+              "description": "Giving an abstract ML term"
+            }
+          ],
+          "lookFor": [
+            "recommendation systems",
+            "e-commerce recommendations",
+            "demand forecasting in transport",
+            "logistics planning"
+          ]
+        }
+      ]
+    },
+    {
+      "qNo": "26",
+      "maxMarks": 2,
+      "question": "How is structured data different from semi-structured data?",
+      "answerKey": "Structured data is organised in rows and columns following a strict, fixed schema (such as relational tables or CSVs). In contrast, semi-structured data does not conform to a rigid tabular grid but contains tags or internal markers to separate data elements (such as JSON or XML).",
+      "points": [
+        {
+          "id": "q26p1",
+          "text": "Defines structured data (rows and columns / fixed schema / tables / CSVs)",
+          "marks": 1,
+          "conceptName": "Types of data",
+          "conceptKey": "data-science:unit-1:types-of-data",
+          "skill": "explain",
+          "mixups": [
+            {
+              "id": "q26p1m1",
+              "description": "Saying structured data has no predefined format"
+            },
+            {
+              "id": "q26p1m2",
+              "description": "Confusing with unstructured data"
+            }
+          ],
+          "lookFor": [
+            "rows and columns",
+            "fixed schema",
+            "relational tables",
+            "spreadsheets or CSV"
+          ]
+        },
+        {
+          "id": "q26p2",
+          "text": "Defines semi-structured data (tags/markers, no fixed grid/schema, JSON/XML)",
+          "marks": 1,
+          "conceptName": "Types of data",
+          "conceptKey": "data-science:unit-1:types-of-data",
+          "skill": "explain",
+          "mixups": [
+            {
+              "id": "q26p2m1",
+              "description": "Describing audio or images"
+            },
+            {
+              "id": "q26p2m2",
+              "description": "Claiming it cannot be parsed"
+            }
+          ],
+          "lookFor": [
+            "tags or markers",
+            "no fixed grid",
+            "JSON or XML",
+            "no rigid schema"
+          ]
+        }
+      ]
+    },
+    {
+      "qNo": "27",
+      "maxMarks": 2,
+      "question": "How can outliers in a dataset be detected and handled?",
+      "answerKey": "Outliers can be detected using statistical methods such as the z-score or IQR rule, or visual tools like box plots and scatter plots. They can be handled by trimming (removal), capping (winsorising), or imputation.",
+      "points": [
+        {
+          "id": "q27p1",
+          "text": "Identifies at least one detection method (e.g., z-score, IQR rule, box plots, scatter plots)",
+          "marks": 1,
+          "conceptName": "Outliers",
+          "conceptKey": "data-science:unit-1:outliers",
+          "skill": "explain",
+          "mixups": [
+            {
+              "id": "q27p1m1",
+              "description": "Stating outliers are detected by taking the mean"
+            },
+            {
+              "id": "q27p1m2",
+              "description": "Confusing outlier detection with feature scaling"
+            }
+          ],
+          "lookFor": [
+            "IQR rule",
+            "z-score",
+            "box plots",
+            "scatter plots"
+          ]
+        },
+        {
+          "id": "q27p2",
+          "text": "Identifies at least one handling method (e.g., trimming/removal, capping/winsorising, imputation)",
+          "marks": 1,
+          "conceptName": "Outliers",
+          "conceptKey": "data-science:unit-1:outliers",
+          "skill": "explain",
+          "mixups": [
+            {
+              "id": "q27p2m1",
+              "description": "Suggesting one-hot encoding"
+            },
+            {
+              "id": "q27p2m2",
+              "description": "Leaving outliers untouched as standard practice"
+            }
+          ],
+          "lookFor": [
+            "trimming or removal",
+            "capping or winsorising",
+            "imputation",
+            "removing them"
+          ]
+        }
+      ]
+    },
+    {
+      "qNo": "28",
+      "maxMarks": 2,
+      "question": "What is data pre-processing?",
+      "answerKey": "Data pre-processing is the process of preparing and cleaning raw data to make it suitable for machine learning or statistical modelling. It includes tasks such as handling missing values, removing duplicates, feature scaling, encoding categorical variables, and discretisation.",
+      "points": [
+        {
+          "id": "q28p1",
+          "text": "Definition of data pre-processing as preparing raw data for modelling or analysis",
+          "marks": 1,
+          "conceptName": "Data pre-processing",
+          "conceptKey": "data-science:unit-1:data-pre-processing",
+          "skill": "explain",
+          "mixups": [
+            {
+              "id": "q28p1m1",
+              "description": "confusing pre-processing with model training"
+            },
+            {
+              "id": "q28p1m2",
+              "description": "defining it only as data collection"
+            }
+          ],
+          "lookFor": [
+            "preparing raw data",
+            "cleaning raw data",
+            "suitable for modelling"
+          ]
+        },
+        {
+          "id": "q28p2",
+          "text": "Stating specific pre-processing activities such as handling missing values, scaling, or encoding",
+          "marks": 1,
+          "conceptName": "Data pre-processing",
+          "conceptKey": "data-science:unit-1:data-pre-processing",
+          "skill": "recall",
+          "mixups": [
+            {
+              "id": "q28p2m1",
+              "description": "listing model evaluation metrics instead"
+            },
+            {
+              "id": "q28p2m2",
+              "description": "listing prediction tasks"
+            }
+          ],
+          "lookFor": [
+            "handling missing values",
+            "scaling features",
+            "removing duplicates",
+            "encoding categorical variables"
+          ]
+        }
+      ]
+    },
+    {
+      "qNo": "29",
+      "maxMarks": 2,
+      "question": "Why must features be normalised before using K-nearest neighbours?",
+      "answerKey": "K-nearest neighbours relies on distance metrics (such as Euclidean distance) to identify neighbours. If features are not normalised, features with larger numeric scales will dominate the distance calculation, causing smaller-scale features to be effectively ignored.",
+      "points": [
+        {
+          "id": "q29p1",
+          "text": "Explanation that KNN relies on distance calculations between data points",
+          "marks": 1,
+          "conceptName": "Distance-based methods",
+          "conceptKey": "data-science:unit-1:distance-based-methods",
+          "skill": "explain",
+          "mixups": [
+            {
+              "id": "q29p1m1",
+              "description": "stating KNN uses gradient descent"
+            },
+            {
+              "id": "q29p1m2",
+              "description": "stating KNN learns weights"
+            }
+          ],
+          "lookFor": [
+            "relies on distance",
+            "calculates Euclidean distance",
+            "distance-based method"
+          ]
+        },
+        {
+          "id": "q29p2",
+          "text": "Explanation that unscaled features with larger ranges dominate the distance metric",
+          "marks": 1,
+          "conceptName": "Distance-based methods",
+          "conceptKey": "data-science:unit-1:distance-based-methods",
+          "skill": "explain",
+          "mixups": [
+            {
+              "id": "q29p2m1",
+              "description": "saying it prevents overfitting only"
+            },
+            {
+              "id": "q29p2m2",
+              "description": "stating normalisation is needed to convert strings to numbers"
+            }
+          ],
+          "lookFor": [
+            "larger scales dominate",
+            "dominate distance calculation",
+            "features with larger values",
+            "distorts the distance"
+          ]
+        }
+      ]
+    },
+    {
+      "qNo": "30",
+      "maxMarks": 2,
+      "question": "How is a continuous attribute discretised? Give an example.",
+      "answerKey": "A continuous attribute is discretised by dividing its continuous numerical values into discrete bins or intervals (e.g., using equal-width, equal-frequency, or domain-based cutoffs). For example, a continuous age attribute can be grouped into categories like Child, Adult, and Senior.",
+      "points": [
+        {
+          "id": "q30p1",
+          "text": "Explaining the mechanism of partitioning continuous values into intervals or bins",
+          "marks": 1,
+          "conceptName": "Data pre-processing",
+          "conceptKey": "data-science:unit-1:data-pre-processing",
+          "skill": "explain",
+          "mixups": [
+            {
+              "id": "q30p1m1",
+              "description": "confusing discretisation with normalisation"
+            },
+            {
+              "id": "q30p1m2",
+              "description": "defining discretisation as one-hot encoding"
+            }
+          ],
+          "lookFor": [
+            "dividing into bins",
+            "grouping into intervals",
+            "splitting into categories",
+            "equal width intervals"
+          ]
+        },
+        {
+          "id": "q30p2",
+          "text": "Providing a valid real-world example of continuous-to-discrete grouping",
+          "marks": 1,
+          "conceptName": "Data pre-processing",
+          "conceptKey": "data-science:unit-1:data-pre-processing",
+          "skill": "write",
+          "mixups": [
+            {
+              "id": "q30p2m1",
+              "description": "giving an example of categorical encoding"
+            },
+            {
+              "id": "q30p2m2",
+              "description": "giving an example of min-max scaling"
+            }
+          ],
+          "lookFor": [
+            "age groups Child Adult Senior",
+            "grouping age into bins",
+            "income into low medium high",
+            "test scores into grades"
+          ]
+        }
+      ]
+    },
+    {
+      "qNo": "31",
+      "maxMarks": 2,
+      "question": "What does K stand for in K-means clustering?",
+      "answerKey": "In K-means clustering, K represents the predefined number of clusters (or centroids) into which the dataset is to be partitioned.",
+      "points": [
+        {
+          "id": "q31p1",
+          "text": "Identifying K as the number of clusters or groups",
+          "marks": 1,
+          "conceptName": "Unsupervised learning",
+          "conceptKey": "data-science:unit-1:unsupervised-learning",
+          "skill": "recall",
+          "mixups": [
+            {
+              "id": "q31p1m1",
+              "description": "confusing with K nearest neighbours"
+            },
+            {
+              "id": "q31p1m2",
+              "description": "calling it number of iterations"
+            }
+          ],
+          "lookFor": [
+            "number of clusters",
+            "number of groups",
+            "number of centroids"
+          ]
+        },
+        {
+          "id": "q31p2",
+          "text": "Stating that K is predefined/set before partitioning the data",
+          "marks": 1,
+          "conceptName": "Unsupervised learning",
+          "conceptKey": "data-science:unit-1:unsupervised-learning",
+          "skill": "explain",
+          "mixups": [
+            {
+              "id": "q31p2m1",
+              "description": "stating K is learned automatically during clustering"
+            },
+            {
+              "id": "q31p2m2",
+              "description": "saying K stands for kernel"
+            }
+          ],
+          "lookFor": [
+            "predefined number",
+            "set before training",
+            "partitions into K clusters",
+            "chosen by the user"
+          ]
+        }
+      ]
+    },
+    {
+      "qNo": "32",
+      "maxMarks": 2,
+      "question": "Name three hyperparameters used in machine learning.",
+      "answerKey": "Three hyperparameters are: learning rate, K in K-nearest neighbours (or K-means), and number of trees/estimators (or maximum depth, batch size).",
+      "points": [
+        {
+          "id": "q32p1",
+          "text": "Naming any two valid machine learning hyperparameters",
+          "marks": 1,
+          "conceptName": "Ensembles, hyperparameters and optimisation",
+          "conceptKey": "data-science:unit-1:ensembles-hyperparameters-and-optimisation",
+          "skill": "recall",
+          "mixups": [
+            {
+              "id": "q32p1m1",
+              "description": "naming internal learned parameters like weights or bias"
+            },
+            {
+              "id": "q32p1m2",
+              "description": "naming evaluation metrics like accuracy"
+            }
+          ],
+          "lookFor": [
+            "learning rate",
+            "K in KNN",
+            "number of trees",
+            "maximum depth"
+          ]
+        },
+        {
+          "id": "q32p2",
+          "text": "Naming a third valid machine learning hyperparameter",
+          "marks": 1,
+          "conceptName": "Ensembles, hyperparameters and optimisation",
+          "conceptKey": "data-science:unit-1:ensembles-hyperparameters-and-optimisation",
+          "skill": "recall",
+          "mixups": [
+            {
+              "id": "q32p2m1",
+              "description": "naming learned weights or slope"
+            },
+            {
+              "id": "q32p2m2",
+              "description": "naming standard pre-processing steps"
+            }
+          ],
+          "lookFor": [
+            "batch size",
+            "number of estimators",
+            "regularisation parameter",
+            "K in K-means"
+          ]
+        }
+      ]
+    },
+    {
+      "qNo": "33",
+      "maxMarks": 2,
+      "question": "What is gradient descent?",
+      "answerKey": "Gradient descent is an optimisation algorithm used to minimise a cost function. It works by iteratively updating parameters and taking steps in the direction of steepest descent (negative gradient).",
+      "points": [
+        {
+          "id": "q33p1",
+          "text": "Defining gradient descent as an optimisation algorithm that minimises a cost/loss function",
+          "marks": 1,
+          "conceptName": "Ensembles, hyperparameters and optimisation",
+          "conceptKey": "data-science:unit-1:ensembles-hyperparameters-and-optimisation",
+          "skill": "recall",
+          "mixups": [
+            {
+              "id": "q33p1m1",
+              "description": "calling it a classification algorithm"
+            },
+            {
+              "id": "q33p1m2",
+              "description": "saying it calculates correlation"
+            }
+          ],
+          "lookFor": [
+            "optimisation algorithm",
+            "minimises cost function",
+            "minimise loss function",
+            "find minimum cost"
+          ]
+        },
+        {
+          "id": "q33p2",
+          "text": "Explaining the iterative process in the direction of steepest descent",
+          "marks": 1,
+          "conceptName": "Ensembles, hyperparameters and optimisation",
+          "conceptKey": "data-science:unit-1:ensembles-hyperparameters-and-optimisation",
+          "skill": "explain",
+          "mixups": [
+            {
+              "id": "q33p2m1",
+              "description": "confusing with finding maximum margin"
+            },
+            {
+              "id": "q33p2m2",
+              "description": "stating it takes random steps"
+            }
+          ],
+          "lookFor": [
+            "direction of steepest descent",
+            "iteratively stepping",
+            "updating parameters",
+            "negative gradient"
+          ]
+        }
+      ]
+    },
+    {
+      "qNo": "34",
+      "maxMarks": 2,
+      "question": "Three SVM classifiers are drawn with different margins. How would you compare them?",
+      "answerKey": "Compare them by evaluating their margin widths and whether any data points fall inside the margin ('gutter'). A good classifier has the maximum/widest margin with no data points inside it; narrower margins or points violating the margin indicate a weaker boundary.",
+      "points": [
+        {
+          "id": "q34p1",
+          "text": "Evaluating the width of the margin (wider/larger margin indicates a better classifier)",
+          "marks": 1,
+          "conceptName": "Support Vector Machines",
+          "conceptKey": "data-science:unit-1:support-vector-machines",
+          "skill": "explain",
+          "mixups": [
+            {
+              "id": "q34p1m1",
+              "description": "stating narrower margins are always better"
+            },
+            {
+              "id": "q34p1m2",
+              "description": "confusing margin with hyperplane slope"
+            }
+          ],
+          "lookFor": [
+            "wide margin is better",
+            "maximum margin",
+            "wider margin",
+            "width of the margin"
+          ]
+        },
+        {
+          "id": "q34p2",
+          "text": "Checking for points inside the margin/gutter (clean margin with no points inside is preferred)",
+          "marks": 1,
+          "conceptName": "Support Vector Machines",
+          "conceptKey": "data-science:unit-1:support-vector-machines",
+          "skill": "explain",
+          "mixups": [
+            {
+              "id": "q34p2m1",
+              "description": "thinking points inside the margin make the model stronger"
+            },
+            {
+              "id": "q34p2m2",
+              "description": "confusing support vectors with points inside the margin"
+            }
+          ],
+          "lookFor": [
+            "points inside the margin",
+            "no points in gutter",
+            "points violating margin",
+            "clean margin"
+          ]
+        }
+      ]
+    },
+    {
+      "qNo": "35",
+      "maxMarks": 2,
+      "question": "How does the radial basis function (RBF) kernel help an SVM?",
+      "answerKey": "The RBF kernel maps the original input data into a higher-dimensional space, enabling the SVM to find a linear separating hyperplane that corresponds to a non-linear decision boundary in the original space.",
+      "points": [
+        {
+          "id": "q35p1",
+          "text": "Mapping data into a higher-dimensional feature space",
+          "marks": 1,
+          "conceptName": "Support Vector Machines",
+          "conceptKey": "data-science:unit-1:support-vector-machines",
+          "skill": "explain",
+          "mixups": [
+            {
+              "id": "q35p1m1",
+              "description": "stating it reduces dimensionality"
+            },
+            {
+              "id": "q35p1m2",
+              "description": "saying it removes outliers"
+            }
+          ],
+          "lookFor": [
+            "higher dimensional space",
+            "maps data to higher dimensions",
+            "transforms into higher dimension",
+            "higher dimension"
+          ]
+        },
+        {
+          "id": "q35p2",
+          "text": "Enabling the SVM to create non-linear decision boundaries for linearly inseparable data",
+          "marks": 1,
+          "conceptName": "Support Vector Machines",
+          "conceptKey": "data-science:unit-1:support-vector-machines",
+          "skill": "explain",
+          "mixups": [
+            {
+              "id": "q35p2m1",
+              "description": "saying it forces the boundary to remain strictly linear"
+            },
+            {
+              "id": "q35p2m2",
+              "description": "confusing RBF with KNN voting"
+            }
+          ],
+          "lookFor": [
+            "non-linear decision boundary",
+            "separate non-linear data",
+            "handles non-linear data",
+            "non-linearly separable"
+          ]
+        }
+      ]
+    }
+  ]
+}
